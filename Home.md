@@ -387,7 +387,7 @@ La aplicación web se dividirá en tres archivos:
 El instructor debe haberle entregado un archivo comprimido que contiene los tres archivos.
 Descomprima el archivo .zip.
 
-El archivo WebSockets.html
+## El archivo WebSockets.html
 Este es el contenido del archivo HTML. Se trata de un documento muy sencillo, dado que no contiene nada de JavaScript (el código está en el archivo WebSockets.js) y toda la información referente al diseño está en el archivo style.css.
 ```
 <!DOCTYPE html>
