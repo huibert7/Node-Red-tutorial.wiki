@@ -343,22 +343,36 @@ msg.srclang = msg.lang.language
 ```
 Cuando se ejecute la función JavaScript, msg.srclang tomará como valor el identificador del idioma que detectó el nodo “idioma”.
  
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/42. Edit function node.png|alt=Edit function node]]
+
 Pulse el botón “Done” para terminar de configurar el nodo “Prepara” y poder continuar.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
+
 Su flujo debería ahora estar tal y como se muestra a continuación.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/43. Build flow (4).png|alt=Build flow (4)]]
+
 Ahora ya estamos en condiciones de utilizar el nodo de traducción, conocido en inglés como “language translator” y que se encuentra bajo el grupo de “IBM Watson”. Arrastre el nodo sobre su espacio de trabajo y colóquelo junto al nodo de “Prepara”. Ahora conecte ambos nodos.
   
- Haga doble click sobre el nodo de traducción para configurarlo. Llame “Traducción” a este nodo. Use las mismas credenciales que usó anteriormente para invocar el servicio de detección de idioma para configurar este nodo.
+Haga doble click sobre el nodo de traducción para configurarlo. Llame “Traducción” a este nodo. Use las mismas credenciales que usó anteriormente para invocar el servicio de detección de idioma para configurar este nodo.
 Como este servicio va a traducir siempre el texto al inglés es importante que el idioma de destino (“Target”) esté marcado como “English” ya que nuestra función no fija ese valor.
 
 Finalmente, asegúrese de que está marcada la opción “Not using translation utility” tal y como se muestra a continuación.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/44. Edit language translator node.png|alt=Edit language translator node]]
+
 Pulse el botón “Done” cuando haya terminado de configurar el nodo.
-  
+
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
 
 Ya nos falta muy poco para terminar nuestro flujo. Solo falta conectar el nodo de “Traducción” con el de “outputsocket” que creamos al inicio. Una vez que lo haya hecho, su flujo debe quedar de la siguiente manera:
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/45. Build flow (5).png|alt=Build flow (5)]]
+
 Nuestro flujo está completo. Para poder probarlo, primero es necesario ponerlo en producción en su servidor. Para ello simplemente pulse el botón “Deploy”.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/46. Deploy.png|alt=Deploy]]
 
 En principio, tras unos pocos segundos, en su browser debería aparecer el mensaje “Successfully Deployed” (Publicado exitosamente).
 
