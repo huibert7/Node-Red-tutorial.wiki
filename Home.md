@@ -112,12 +112,16 @@ Si aún no tiene un ID de IBM, como parte del proceso de registro deberá obtene
 Si ya tiene un ID de IBM, puede usarlo para solicitar su cuenta de evaluación y una vez completado el proceso podrá usar el servicio con el ID de IBM que ya tenía.
 
 Para obtener su ID de IBM, pulse el siguiente botón:
-   
+
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/3. Create Account.png|alt=Create Account]]
 
 A continuación le aparecerá la siguiente forma, la cual deberá rellenar para poder obtener su ID de IBM y poder empezar a trabajar.
 
-Primero rellene los datos de su correo electrónico y valídelo. Posteriormente rellene los datos de la forma y pulse el botón
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/4. Registration.png|alt=Registration]]
+
+Primero rellene los datos de su correo electrónico y valídelo. Posteriormente rellene los datos de la forma y pulse el siguiente botón:
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/5. Create Account.png|alt=Create Account]]
 
 A continuación, IBM le mandará un correo electrónico a la dirección que proporcionó. Lea el correo y siga las instrucciones para terminar el proceso de registro. Ya está listo para empezar a usar la plataforma PaaS de IBM.
 
