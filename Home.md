@@ -165,17 +165,39 @@ Pulse el botón Node-RED Starter para iniciar la activación del servicio.
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/13. Node-Red Starter.png|alt=Node-Red Starter]]
 
 Introduzca un nombre cualquiera (por ejemplo MiTraductor) para su aplicación.
-Pulse el botón
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/14. Create a Cloud Foundry App.png|alt=Create a Cloud Foundry App]]
+
+Pulse el siguiente botón:
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/9. Create.png|alt=Create]]
+
 IBM Cloud creará entonces un nuevo entorno para ejecutar sus aplicaciones. Este es un proceso que puede durar unos minutos. Espere a que en la pantalla se indique que su aplicación está despierta (“Awake” en inglés), tal y como se muestra a continuación.
  
- Para iniciar la configuración de su entorno de desarrollo Node-RED pulse el siguiente botón:
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/15. MyApp.png|alt=MyApp]]
+
+Para iniciar la configuración de su entorno de desarrollo Node-RED pulse el siguiente botón:
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/16. Routes.png|alt=Routes]]
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/17. Welcome to Node-RED.png|alt=Welcome to Node-RED]]
+
 Pulse el botón “Next” para continuar.
+
 Como se trata de un ejercicio que pretendemos ejecutar en menos de 45 minutos, vamos a realizar la configuración más básica posible del entorno Node-RED, sin ponerle seguridad alguna. Es evidente, que en condiciones normales, esto no es algo recomendable.
    
- Haga click en la casilla para confirmar que no desea seguridad y luego pulse el botón “Next” para continuar.
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/18. Secure Node-RED.png|alt=Secure Node-RED]]
+
+Haga click en la casilla para confirmar que no desea seguridad y luego pulse el botón “Next” para continuar.
+
 Ignore la siguiente pantalla y simplemente pulse el botón “Next” para continuar.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/19. Browse available nodes.png|alt=Browse available nodes]]
+
 Ya casi terminamos. En la siguiente pantalla simplemente pulse el botón “Finish” para terminar de configurar el ambiente y arrancar la instancia. Cuando aparezca la siguiente pantalla, habremos completado el proceso de configuración y estaremos listos para empezar.
   
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/20. Node-RED.png|alt=Node-RED]]
+
 ## Desarrollo de la aplicación con Node-RED
 
 ### Conectarse a IBM Cloud
