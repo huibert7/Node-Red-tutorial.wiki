@@ -131,8 +131,12 @@ Nuestra aplicación será muy sencilla y solo usará dos servicios. Por un lado 
 
 El servicio de traducción de Watson, al igual que todos los demás, está disponible en el catálogo de servicios de IBM Cloud, el cual se muestra a continuación.
  
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/6. Service Catalog.png|alt=Service Catalog]]
+
 Seleccione la sección de AI (Inteligencia artificial para encontrar el servicio de traducción de Watson.
 Ahora pulse el botón de Language Translator.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/7. Service Catalog AI.png|alt=Service Catalog AI]]
 
 En la siguiente pantalla se muestra información adicional del servicio que usaremos.
 Simplemente pulse el botón
