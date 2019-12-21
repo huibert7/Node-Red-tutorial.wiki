@@ -294,22 +294,39 @@ En este caso la configuración será más sencilla, porque vamos a reutilizar la
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
 
 En este momento, en su espacio de trabajo deben aparecer dos nodos, tal y como se muestra a continuación.
-   
+
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/37. Build flow (2).png|alt=Build flow (2)]]
 
 En nuestro flujo, lo primero que debemos hacer tras recibir el mensaje es identificar el idioma en el que fue escrito. Para ello vamos a usar el nodo “language identifify" que se encuentra dentro del grupo “IBM Watson” en la paleta de nodos. Arrastre el nodo desde la paleta y colóquelo entre los dos websockets que ya ha configurado.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/38. Language Identity.png|alt=Language Identity]]
+
 Conecte el nodo “inputsocket” con el nodo “language identity”. Haga doble click sobre el segundo nodo para configurarlo. Vamos a hacer dos cosas. Vamos a cambiar el nombre del nodo a “idioma” y vamos a proporcionar las credenciales que Node-RED necesita para poder invocar el servicio.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/39. Language Identity config.png|alt=Language Identity config]]
+
 Los campos Username y Password se deben rellenar con el usuario y password que usan para conectarse a IBM Cloud. El API Key es un poco más difícil de obtener. En su navegador regrese a la página que muestra su tablero de control.
-   
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/21. Dashboard.png|alt=Dashboard]]
+
 Haga click sobre “Services” dentro de la tarjeta “Resource summary”.En la siguiente página se muestra una lista de recursos.
 
-Haga click sobre el servicio cuyo nombre empieza por “Language Translator-“. Eso lo lleva a una página en la que se muestra el 
-API Key y el URL del servicio de traducción. Como la clave está oculta por cuestiones de seguridad, debe pulsar “show credentials” para poder verla y copiarla.
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/40. Resources.png|alt=Resources]]
+
+Haga click sobre el servicio cuyo nombre empieza por “Language Translator-“. Eso lo lleva a una página en la que se muestra el API Key y el URL del servicio de traducción. Como la clave está oculta por cuestiones de seguridad, debe pulsar “show credentials” para poder verla y copiarla.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/11. Language Translator (credentials).png|alt=Language Translator (credentials)]]
 
 Con esta información ya puede completar la información requerida. Pulse el botón “Done” para terminar de configurar el nodo “idioma” y poder continuar.
    
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
+
 Ahora ya tenemos los dos primeros nodos de nuestro flujo configurados y conectados.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/41. Build flow (3).png|alt=Build flow (3)]]
+
 Cuando un websocket recibe un mensaje, automáticamente crea una variable JavaScript llamada msg y guarda el cuerpo del mensaje (en nuestro caso una cadena de caracteres) en el atributo payload de esa misma variable.
+
 El nodo de detección de idioma funciona de forma muy sencilla, analiza el texto que le llega en msg.payload y regresa el resultado (bajo la forma de un código de idioma, como por ejemplo “en-US”) en msg.lang.language. Como la detección de idiomas no es una ciencia exacta, especialmente con mensajes cortos, también nos provee el porcentaje de probabilidad de que el resultado sea correcto en msg.lang.confidence.
 El nodo de detección de idiomas no altera de forma alguna el contenido de msg.payload, por lo que este valor puede ser utilizado por el siguiente nodo. Sin embargo, no podemos confiar en que todos los nodos siempre preservarán los atributos de la variable msg. Por ejemplo, el nodo de traducción automática recibe el texto a traducir en msg.payload y lo reemplaza por la versión traducida. Eso significa que si quisiéramos conservar el texto original, deberíamos conservarlo en otro atributo de la variable msg que sepamos que no será alterado posteriormente por el flujo. Como en este caso no tenemos interés en preservar el mensaje original, el problema es más sencillo y no tenemos de qué preocuparnos.
 El nodo de traducción, que usaremos más adelante, necesita saber de qué idioma a qué otro idioma debe traducir el texto. El nodo de traducción espera que msg.srclang contenga el identificador del idioma original (por ejemplo es-MX para un texto escrito en español mexicano) y que msg.destlang. contenga el identificador del idioma destino (en nuestro caso siempre será en, o sea inglés).
