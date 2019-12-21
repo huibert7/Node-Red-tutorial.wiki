@@ -383,10 +383,11 @@ aqu&iacute;..." required></textarea>
       <script src="appTest.js"></script>
 </body>
 </html>
-
+```
 Como podrá observar, esta página web realmente solo contiene una lista en la que mostraremos el mensaje enviado al servidor así como la respuesta que recibamos y una forma que usaremos para capturar el mensaje junto con el botón que presionará el usuario para mandarlo.
 El archivo WebSockets.js
 Este archivo contiene el código JavaScript que le da la inteligencia a nuestra página HTML. Si observa el código, verá que solo definimos una función, la cual se ejecutará cuando se termine de cargar la página HTML. En ella se crea el WebSocket y se definen todas las funciones callback que invocará el navegador cuando se produzcan eventos relacionados con ese objeto, como el establecimiento de la conexión, la recepción de un mensaje, etc.
+```
 window.onload = function() {
 
    // El DOM permite obtener referencias hacia los elementos de la página HTML
@@ -434,19 +435,25 @@ mensaje.
   };
 
  };
-El archivo style.css
+```
+## El archivo style.css
 Este archivo realmente no es muy importante. Solo contiene la hoja de estilos que le da forma y color a la página HTML. Si no le gusta la apariencia de la página, puede usar un editor de CSS3 para modificar este archivo y así cambiar el diseño de la misma.
-Probemos la aplicación
+
+## Probemos la aplicación
 Normalmente este es el punto en el que subiríamos la aplicación web a la nube para probarla. Sin embargo, en este caso, para fines puramente pedagógicos, primero vamos a hacer una prueba local. La idea es tener la aplicación web en nuestra PC y dejar que se conecte al WebSocket que estará corriendo sobre BlueMix. Eso demostrará que nuestro flujo es realmente un componente que puede ser utilizado de forma remota desde cualquier página web, aunque no esté en Bluemix.
+
 Abra cualquier navegador reciente y abra el archivo WebSockets.html, ya sea usando la opción “Open File...” o equivalente o arrastrando el archivo sobre la ventana de su browser. Esto es lo que debería ver:
  
- Aquí les dejo unas frases en distinto idiomas para que puedan probar la aplicación.
-Holandés
+Aquí les dejo unas frases en distinto idiomas para que puedan probar la aplicación.
+
+**Holandés**
 Ik ben in Utrecht geboren.
 Op een dag zal Nederland het WK winnen.
-Francés
+
+**Francés**
 J’ai fait mes études en France, à Bordeaux.
 Je regrette énormément l’incendie qui a brulé la cathédrale de Nôtre Dame de Paris.
-Alemán
+
+**Alemán**
 Ich habe Deutsch in Genf gelernt.
 Fussball ist ein spiel und am ende gewinnt Deutschland
