@@ -151,16 +151,21 @@ Una vez creado el servicio, la página le muestra información acerca de cómo u
 
 Si hace click sobre la pestaña “Credencials” podrá obtener información acerca de los parámetros que necesitará para pode enfocar el servicio de forma segura sin que nadie más pueda usarlo.
 
-[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/11. Language Translator (credentials).png|alt=11. Language Translator (credentials)]]
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/11. Language Translator (credentials).png|alt=Language Translator (credentials)]]
 
 Anote el API Key porque lo necesitará más adelante en el ejercicio.
 
 ### Activación del servicio de Node-RED
 Tal y como ya mencionamos anteriormente, usaremos Node-RED para crear el flujo aflictivo en el servidor. Para poder crear el servicio de Node-RED, debemos regresar al catálogo de servicios de IBM Cloud y seleccionar la pestaña Starter Kit, tal y como se muestra a continuación.
-  
- Pulse el botón Node-RED Starter para iniciar la activación del servicio.
- Introduzca un nombre cualquiera (por ejemplo MiTraductor) para su aplicación.
-  Pulse el botón
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/12. Service Catalog (starter kit).png|alt=Service Catalog (starter kit)]]
+
+Pulse el botón Node-RED Starter para iniciar la activación del servicio.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/13. Node-Red Starter.png|alt=Node-Red Starter]]
+
+Introduzca un nombre cualquiera (por ejemplo MiTraductor) para su aplicación.
+Pulse el botón
 IBM Cloud creará entonces un nuevo entorno para ejecutar sus aplicaciones. Este es un proceso que puede durar unos minutos. Espere a que en la pantalla se indique que su aplicación está despierta (“Awake” en inglés), tal y como se muestra a continuación.
  
  Para iniciar la configuración de su entorno de desarrollo Node-RED pulse el siguiente botón:
