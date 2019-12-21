@@ -23,7 +23,10 @@ Esta innovación creó toda una nueva generación de aplicaciones web que se con
 Sin embargo, a pesar de todas sus virtudes, la función XMLHttpRequest tiene una serie de limitantes importantes. La principal es que la interacción con el servidor debe iniciarse desde el cliente, ya sea por una interacción desde el interfaz gráfico (por ejemplo apretando un botón) o a través de un temporizador. Esto significa que si queremos actualizar las páginas conectadas a nuestro servidor como respuesta a un evento enviado por el servidor, simplemente no es posible hacerlo usando XMLHttpRequest. Por eso, cuando seguimos un evento deportivo por Internet, tenemos que estar recargando la página una y otra vez, para ver si ha cambiado el marcador. Ese sistema de estar poleando el servidor una y otra vez es sumamente ineficiente y la carga de peticiones que genera obliga a invertir mucho en infraestructura, un gasto que se podría evitar. Por eso era necesario buscar otra solución mucho más elegante.
 
 ## WebSockets
-Se trata de un concepto muy similar al de los sockets TCP/IP y que permite que una aplicación web establezca un canal de comunicación bi-direccional persistente entre la capa de presentación HTML en el browser y el servidor. Los WebSockets utilizan los puertos estándar de http y https (80 y 443 respectivamente) y la especificación fue diseñada para evitar problemas causados por el uso de proxies y de firewalls. Es importante recalcar que aunque los WebSockets usan el puerto 80 al igual que HTTP, usan un protocolo de comunicación distinto, razón por la cual se usa ws:// en la URL en lugar de http://. También es posible encriptar la comunicación usando el protocolo wss://, el cual usará el puerto 443 (el mismo que HTTPS).
+Se trata de un concepto muy similar al de los sockets TCP/IP y que permite que una aplicación web establezca un canal de comunicación bi-direccional persistente entre la capa de presentación HTML en el browser y el servidor. Los WebSockets utilizan los puertos estándar de http y https (80 y 443 respectivamente) y la especificación fue diseñada para evitar problemas causados por el uso de proxies y de firewalls.
+
+Es importante recalcar que aunque los WebSockets usan el puerto 80 al igual que HTTP, usan un protocolo de comunicación distinto, razón por la cual se usa ws:// en la URL en lugar de http://. También es posible encriptar la comunicación usando el protocolo wss://, el cual usará el puerto 443 (el mismo que HTTPS).
+
 En el cliente usaremos JavaScript para interactuar con los WebSockets en la página web y del lado del servidor se puede usar una variedad de lenguajes de programación, entre los cuales están JavaScript (usado tras bambalinas por Node-Red, la tecnología que usaremos en este ejercicio) o Java (a partir de JEE 7).
 
 ### Posibles problemas
@@ -101,6 +104,8 @@ Esa línea de código está claramente mal porque el browser espera que el atrib
 Si lo desea, puede omitir esta sección, ya que todo el trabajo preliminar ya ha sido realizado para usted por IBM. Sin embargo, esta información puede ser interesante si dese ejecutar posteriormente el ejercicio con su propia cuenta de IBM Cloud.
 ### Creación de una cuenta en IBM Cloud
 Para empezar a desarrollar su primer proyecto sobre IBM Cloud conéctese a http:// cloud.ibm.com/login
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/2. Login.png|alt=Login]]
 
 Si aún no tiene un ID de IBM, como parte del proceso de registro deberá obtener uno, el cual le servirá para poder acceder a su cuenta de IBM Cloud. Además de ser un requisito para poder usar la plataforma PaaS, tener un ID de IBM le permitirá realizar otras operaciones en el sitio web de IBM como por ejemplo obtener white papers, descargar software de evaluación de IBM o participar en los foros de discusión de IBM developerWorks (http://www.ibm.com/ developerworks), un sitio web que es una mina de oro para desarrolladores.
 
