@@ -446,14 +446,14 @@ Abra cualquier navegador reciente y abra el archivo WebSockets.html, ya sea usan
  
 Aquí les dejo unas frases en distinto idiomas para que puedan probar la aplicación.
 
-**Holandés**
-Ik ben in Utrecht geboren.
-Op een dag zal Nederland het WK winnen.
+**Holandés**<br>
+Ik ben in Utrecht geboren.<br>
+Op een dag zal Nederland het WK winnen.<br>
 
 **Francés**
-J’ai fait mes études en France, à Bordeaux.
-Je regrette énormément l’incendie qui a brulé la cathédrale de Nôtre Dame de Paris.
+J’ai fait mes études en France, à Bordeaux.<br>
+Je regrette énormément l’incendie qui a brulé la cathédrale de Nôtre Dame de Paris.<br>
 
-**Alemán**
-Ich habe Deutsch in Genf gelernt.
-Fussball ist ein spiel und am ende gewinnt Deutschland
+**Alemán**<br>
+Ich habe Deutsch in Genf gelernt.<br>
+Fussball ist ein spiel und am ende gewinnt Deutschland<br>
