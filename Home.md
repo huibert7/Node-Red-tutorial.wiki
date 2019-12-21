@@ -275,15 +275,28 @@ Para continuar, pulse el botón “Add”.
 
 Ahora ya solo falta ponerle un nombre a este nodo para facilitar la lectura del flujo. En mi caso decidí llamarlo “inputsocket”.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/33. Websocket edit pane (2).png|alt=Websocket edit pane (2)]]
+
 Pulse el botón “Done” para continuar”.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
+
 Como nuestro flujo tan solo tiene un nodo, aún no hace, así que continuemos agregando más nodos. Sabemos que la respuesta de nuestro flujo se entregará a través de un websocket. Por lo tanto, podemos arrastrar un websocket de tipo “output” a nuestro espacio de trabajo.
    
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/35. Output Websocket.png|alt=Output websocket]]
+
 Este websocket también se necesita configurar. Utilizando el mismo procedimiento que el que usamos para el websocket de entrada, modifique los campos tal y como se indica en la siguiente pantalla.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/36. Output Websocket edit pane.png|alt=Output Websocket edit pane]]
 
 En este caso la configuración será más sencilla, porque vamos a reutilizar la misma ruta que la que usamos para el websocket de entrada. Esto es normal, dado que en realidad estamos hablando de un solo WebSocket, el cual se va a usar tanto para recibir mensajes como para mandar la contestación al browser. Elija un nombre para este nodo (yo decidí llamarlo “outputsocket”). Pulse el botón “Done” para continuar”.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
+
 En este momento, en su espacio de trabajo deben aparecer dos nodos, tal y como se muestra a continuación.
    
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/37. Build flow (2).png|alt=Build flow (2)]]
+
 En nuestro flujo, lo primero que debemos hacer tras recibir el mensaje es identificar el idioma en el que fue escrito. Para ello vamos a usar el nodo “language identifify" que se encuentra dentro del grupo “IBM Watson” en la paleta de nodos. Arrastre el nodo desde la paleta y colóquelo entre los dos websockets que ya ha configurado.
 Conecte el nodo “inputsocket” con el nodo “language identity”. Haga doble click sobre el segundo nodo para configurarlo. Vamos a hacer dos cosas. Vamos a cambiar el nombre del nodo a “idioma” y vamos a proporcionar las credenciales que Node-RED necesita para poder invocar el servicio.
 Los campos Username y Password se deben rellenar con el usuario y password que usan para conectarse a IBM Cloud. El API Key es un poco más difícil de obtener. En su navegador regrese a la página que muestra su tablero de control.
