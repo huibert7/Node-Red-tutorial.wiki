@@ -261,7 +261,7 @@ Es necesario configurar el websocket, por lo que simplemente hacemos doble-click
 El tipo de websocket definido por defecto (“Listen on”) es correcto, por lo que no es necesario cambiarlo.
 Lo que sí debemos definir es la ruta (path en inglés) en la que estará escuchando nuestro websocket. Para ello es necesario pulsar el botón con el ícono en forma de lápiz:
 
-[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/31. Websocket edit pane.png|alt=Websocket edit pane]]
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/30. Edit icon.png|alt=Edit icon]]
 
 Esto nos abre una nueva ventana en la que podemos definir la ruta en la que estará escuchando nuestro WebSocket. Por defecto vemos que la ruta usada es /ws/example. Sin embargo es muy fácil cambiarlo por la ruta que más le guste.
 
