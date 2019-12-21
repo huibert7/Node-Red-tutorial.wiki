@@ -134,12 +134,17 @@ El servicio de traducción de Watson, al igual que todos los demás, está dispo
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/6. Service Catalog.png|alt=Service Catalog]]
 
 Seleccione la sección de AI (Inteligencia artificial para encontrar el servicio de traducción de Watson.
-Ahora pulse el botón de Language Translator.
 
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/7. Service Catalog AI.png|alt=Service Catalog AI]]
 
-En la siguiente pantalla se muestra información adicional del servicio que usaremos.
-Simplemente pulse el botón
+Ahora pulse el botón de Language Translator.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/8. Language Translator.png|alt=Language Translator]]
+
+En la siguiente pantalla se muestra información adicional del servicio que usaremos. Simplemente pulse el siguiente botón:
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/9. Create.png|alt=Create]]
+
 Una vez creado el servicio, la página le muestra información acerca de cómo usar el servicio.
  
 Si hace click sobre la pestaña “Credencials” podrá obtener información acerca de los parámetros que necesitará para pode enfocar el servicio de forma segura sin que ningún otro cliente de IBM Cloud pueda usarlo.
