@@ -318,7 +318,7 @@ Haga click sobre el servicio cuyo nombre empieza por “Language Translator-“.
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/11. Language Translator (credentials).png|alt=Language Translator (credentials)]]
 
 Con esta información ya puede completar la información requerida. Pulse el botón “Done” para terminar de configurar el nodo “idioma” y poder continuar.
-   
+
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
 
 Ahora ya tenemos los dos primeros nodos de nuestro flujo configurados y conectados.
@@ -328,26 +328,40 @@ Ahora ya tenemos los dos primeros nodos de nuestro flujo configurados y conectad
 Cuando un websocket recibe un mensaje, automáticamente crea una variable JavaScript llamada msg y guarda el cuerpo del mensaje (en nuestro caso una cadena de caracteres) en el atributo payload de esa misma variable.
 
 El nodo de detección de idioma funciona de forma muy sencilla, analiza el texto que le llega en msg.payload y regresa el resultado (bajo la forma de un código de idioma, como por ejemplo “en-US”) en msg.lang.language. Como la detección de idiomas no es una ciencia exacta, especialmente con mensajes cortos, también nos provee el porcentaje de probabilidad de que el resultado sea correcto en msg.lang.confidence.
+
 El nodo de detección de idiomas no altera de forma alguna el contenido de msg.payload, por lo que este valor puede ser utilizado por el siguiente nodo. Sin embargo, no podemos confiar en que todos los nodos siempre preservarán los atributos de la variable msg. Por ejemplo, el nodo de traducción automática recibe el texto a traducir en msg.payload y lo reemplaza por la versión traducida. Eso significa que si quisiéramos conservar el texto original, deberíamos conservarlo en otro atributo de la variable msg que sepamos que no será alterado posteriormente por el flujo. Como en este caso no tenemos interés en preservar el mensaje original, el problema es más sencillo y no tenemos de qué preocuparnos.
+
 El nodo de traducción, que usaremos más adelante, necesita saber de qué idioma a qué otro idioma debe traducir el texto. El nodo de traducción espera que msg.srclang contenga el identificador del idioma original (por ejemplo es-MX para un texto escrito en español mexicano) y que msg.destlang. contenga el identificador del idioma destino (en nuestro caso siempre será en, o sea inglés).
+
 Ya tenemos el identificador del idioma original del texto, el cual está almacenado en msg.lang.language. El único problema es que el nodo de traducción espera que ese valor esté en msg.srclang por lo que es necesario copiar el valor de un atributo a otro. Eso es algo que vamos a hacer usando una función JavaScript.
+
 Agregue un nodo de tipo “function” a su flujo y conéctelo al nodo de idioma. Haga doble click sobre el mismo para editarlo.
+
 A este nodo le vamos a poner el nombre de “Prepara” porque solo se va a encargar de preparar los valores que espera recibir el siguiente nodo, que será el de traducción de texto. También vamos a completar la función JavaScript para que haga lo que necesitamos. En este caso solo necesitamos agregar la siguiente línea:
+```
 msg.srclang = msg.lang.language
+```
 Cuando se ejecute la función JavaScript, msg.srclang tomará como valor el identificador del idioma que detectó el nodo “idioma”.
  
-  Pulse el botón “Done” para terminar de configurar el nodo “Prepara” y poder continuar.
+Pulse el botón “Done” para terminar de configurar el nodo “Prepara” y poder continuar.
 Su flujo debería ahora estar tal y como se muestra a continuación.
 Ahora ya estamos en condiciones de utilizar el nodo de traducción, conocido en inglés como “language translator” y que se encuentra bajo el grupo de “IBM Watson”. Arrastre el nodo sobre su espacio de trabajo y colóquelo junto al nodo de “Prepara”. Ahora conecte ambos nodos.
   
  Haga doble click sobre el nodo de traducción para configurarlo. Llame “Traducción” a este nodo. Use las mismas credenciales que usó anteriormente para invocar el servicio de detección de idioma para configurar este nodo.
 Como este servicio va a traducir siempre el texto al inglés es importante que el idioma de destino (“Target”) esté marcado como “English” ya que nuestra función no fija ese valor.
+
 Finalmente, asegúrese de que está marcada la opción “Not using translation utility” tal y como se muestra a continuación.
+
 Pulse el botón “Done” cuando haya terminado de configurar el nodo.
   
- Ya nos falta muy poco para terminar nuestro flujo. Solo falta conectar el nodo de “Traducción” con el de “outputsocket” que creamos al inicio. Una vez que lo haya hecho, su flujo debe quedar de la siguiente manera:
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/34. Done button.png|alt=Done button]]
+
+Ya nos falta muy poco para terminar nuestro flujo. Solo falta conectar el nodo de “Traducción” con el de “outputsocket” que creamos al inicio. Una vez que lo haya hecho, su flujo debe quedar de la siguiente manera:
+
 Nuestro flujo está completo. Para poder probarlo, primero es necesario ponerlo en producción en su servidor. Para ello simplemente pulse el botón “Deploy”.
+
 En principio, tras unos pocos segundos, en su browser debería aparecer el mensaje “Successfully Deployed” (Publicado exitosamente).
+
 Ya podemos conectarnos al WebSocket desde cualquier página web. Sin embargo, para ello necesitamos crear primero una página HTML, lo cual es exactamente lo que haremos en la siguiente sección. 
   
 ## Desarrollo de la aplicación web
