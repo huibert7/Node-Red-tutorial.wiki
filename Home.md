@@ -204,23 +204,39 @@ Ya casi terminamos. En la siguiente pantalla simplemente pulse el botón “Fini
 Para empezar a desarrollar su primer proyecto sobre IBM Cloud conéctese a http://
 cloud.ibm.com/login e introduzca el IBM ID que creó o que se le proporcionó. Pulse el botón “Continue” y luego proporcione la clave de acceso.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/2. Login.png|alt=Login]]
+
 Si sus datos son correctos, el sistema le dará al acceso a su tablero de control (“Dashboard” en inglés), en el cual se muestra de forma resumida la información de su ambiente PaaS.
     
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/21. Dashboard.png|alt=Dashboard]]
+
 Como podrá observar, ya tiene dos servicios activados, los cuales fueron creados previamente (un ambiente de desarrollo con Node-RED y el servicio de traducción de Watson que usaremos más adelante).
 
 Haga click sobre “View Resources”.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/22. Resources.png|alt=Resources]]
+
 Ahora haga click sobre la liga correspondiente a su aplicación dentro del apartado “Cloud Foundry Apps”.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/23. Cloud Foundry Apps.png|alt=Cloud Foundry Apps]]
+
 Esto le lleva a una página en la que puede ver el estatus de su aplicación. En este momento debe tener una sola instancia funcionando, la cual tiene asignada 256MB de memoria.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/24. App status.png|alt=App status]]
 
 Al tratarse de una cuenta de evaluación, sin costo, la cantidad de memoria que puede tener la instancia está limitada. Sin embargo, para ambientes productivos es posible contratar entornos mucho más grandes.
 
 Para acceder al entorno de desarrollo Node-RED pulse el triángulo situado dentro del botón “Routes” para que aparezca el siguiente menú:
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/25. Routes.png|alt=Routes]]
+
 Haga click sobre el URL (en este caso MiTraductor.mybluemix.net, pero en su caso depende
-del nombre que le haya puesto a la aplicación). Esto le llevará a la página de Node-RED. Pulse el siguiente botón para empezar a desarrollar:
-   
+del nombre que le haya puesto a la aplicación). Esto le llevará a la página de Node-RED.
+
+Pulse el siguiente botón para empezar a desarrollar:
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/26. Go to Node-RED.png|alt=Go to Node-RED]]
+
 ### Desarrollo del flujo en Node-RED
 Node-RED es un entorno de programación visual que corre sobre Node.js. Con Node-RED vamos a construir flujos que reciben una entrada y depositan el resultado en una salida. En nuestro caso, lo que vamos a hacer es un flujo que reciba el texto en un idioma cualquiera , que reconozca en qué idioma fue escrito y si Watson sabe traducirlo al inglés, devuelva el texto en ese idioma como salida.
 
