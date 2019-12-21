@@ -245,21 +245,34 @@ La comunicación entre el navegador y el servidor se hará mediante el uso de we
 ### Construcción del flujo
 Si siguió las instrucciones previas, en este momento su pantalla debe mostrar algo muy similar a lo que se aprecia en la siguiente imagen:
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/27. Build flow.png|alt=Build flow]]
+
 El flujo se construye deslizando nodos de la paleta situada del lado izquierdo de la pantalla al espacio vacío en el centro cuyo tab tiene el nombre “Flow 1”.
 
 Sabemos que nuestro flujo va a recibir el texto a traducir a través de un websocket. Por lo tanto vamos a empezar a diseñar nuestro flujo arrastrando un websocket de la sección “input”.
   
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/28. Websocket.png|alt=Websocket]]
+
 Tengan cuidado porque hay otro websocket en la sección “output” que es diferente y que usaremos más adelante.
 Es necesario configurar el websocket, por lo que simplemente hacemos doble-click sobre el ícono para editar la configuración.
 
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/29. Websocket config.png|alt=Websocket config]]
+
 El tipo de websocket definido por defecto (“Listen on”) es correcto, por lo que no es necesario cambiarlo.
 Lo que sí debemos definir es la ruta (path en inglés) en la que estará escuchando nuestro websocket. Para ello es necesario pulsar el botón con el ícono en forma de lápiz:
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/31. Websocket edit pane.png|alt=Websocket edit pane]]
 
 Esto nos abre una nueva ventana en la que podemos definir la ruta en la que estará escuchando nuestro WebSocket. Por defecto vemos que la ruta usada es /ws/example. Sin embargo es muy fácil cambiarlo por la ruta que más le guste.
 
 Para este ejercicio decidí usar la ruta /ws/misocket, por lo que le sugiero que haga lo mismo para poder seguir las instrucciones. Esto significa que, en mi caso, para conectarme a este websocket deberé usar el siguiente URL, ws://mitraductor.mybluemix.net/ws/misocket.
  
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/31. Websocket edit pane.png|alt=Websocket edit pane]]
+
 Para continuar, pulse el botón “Add”.
+
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/32. Add button.png|alt=Add button]]
+
 Ahora ya solo falta ponerle un nombre a este nodo para facilitar la lectura del flujo. En mi caso decidí llamarlo “inputsocket”.
 
 Pulse el botón “Done” para continuar”.
