@@ -147,6 +147,8 @@ En la siguiente pantalla se muestra información adicional del servicio que usar
 
 Una vez creado el servicio, la página le muestra información acerca de cómo usar el servicio.
  
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/Images/10. Language Translator (created).png|alt=Language Translator (created)]]
+
 Si hace click sobre la pestaña “Credencials” podrá obtener información acerca de los parámetros que necesitará para pode enfocar el servicio de forma segura sin que ningún otro cliente de IBM Cloud pueda usarlo.
 
 Anote el API Key porque lo necesitará más adelante en el ejercicio.
