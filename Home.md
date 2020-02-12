@@ -100,8 +100,6 @@ Esa línea de código está claramente mal porque el browser espera que el atrib
       socket.onmessage(evento);
    }
 ```
-## Trabajo preliminar
-Si lo desea, puede omitir esta sección, ya que todo el trabajo preliminar ya ha sido realizado para usted por IBM. Sin embargo, esta información puede ser interesante si dese ejecutar posteriormente el ejercicio con su propia cuenta de IBM Cloud.
 ### Creación de una cuenta en IBM Cloud
 Para empezar a desarrollar su primer proyecto sobre IBM Cloud conéctese a http:// cloud.ibm.com/login
 
