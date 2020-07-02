@@ -396,7 +396,7 @@ Busque el nodo "node-red-contrib-config".
 
 
 
-Pulse el botón "install" ![Botón Deploy](images2/67. Install.png)y luego "Close" ![Botón Deploy](images2/68. Close.png)
+Pulse el botón "install" [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/67. Install.png|alt=Botón Install]] y luego "Close" [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/68. Close.png|alt=Botón Close]]
 
 Ahora ya podemos instalar el nuevo nodo. Busque el nodo "Config" en su paleta, dentro del grupo "function".
 
