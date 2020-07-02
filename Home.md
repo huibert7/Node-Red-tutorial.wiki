@@ -386,7 +386,7 @@ Ya nos falta muy poco para terminar nuestro flujo. Solo falta conectar el nodo d
 
 Nuestro flujo está casi completo. Solo nos falta proveer la información que necesitan los dos nodos de websockets para funcionar, a saber el servidor en el que correrá el flujo y el puerto que usaremos para conectarnos. Como se trata de información que deben compartir los dos nodos, vamos a usar un nodo de configuración que provea esa información a todos los nodos del flujo que la requieran. Eso es más eficiente que agregar la misma información en cada uno de los nodos. Para ello vamos a añadir a nuestro flujo, un nodo de configuración, pero ese nodo no se encuentra actualmente en nuestra paleta, por lo que primero debemos agregarlo.
 
-Haga click en el menú ![Botón Deploy](images2/11. Hamburger menu.png)y seleccione la opción "Manage palette"
+Haga click en el menú [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/11. Hamburger menu.png|alt=Menú hamburguesa]] y seleccione la opción "Manage palette"
 
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/65. Manage palette.png|alt=Manage Palette]]
 
