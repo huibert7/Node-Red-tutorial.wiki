@@ -33,8 +33,7 @@ IBM Cloud es la plataforma PaaS (Platform as a Service) de IBM. Con IBM Cloud es
 
 ### Creación de una cuenta en IBM Cloud
 Para empezar a desarrollar su primer proyecto sobre IBM Cloud conéctese a http:// cloud.ibm.com/login
-
-![Login screen](images2/2. Login.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/2. Login.png|alt=Logi Screen]]
 
 Si aún no tiene un ID de IBM, como parte del proceso de registro deberá obtener uno, el cual le servirá para poder acceder a su cuenta de IBM Cloud. Además de ser un requisito para poder usar la plataforma PaaS, tener un ID de IBM le permitirá realizar otras operaciones en el sitio web de IBM como por ejemplo obtener white papers, descargar software de evaluación de IBM o participar en los foros de discusión de IBM developerWorks (http://www.ibm.com/ developerworks), un sitio web que es una mina de oro para desarrolladores.
 
