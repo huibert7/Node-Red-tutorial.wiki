@@ -314,15 +314,11 @@ En este momento, en su espacio de trabajo deben aparecer dos nodos, tal y como s
 
 En nuestro flujo, lo primero que debemos hacer tras recibir el mensaje es identificar el idioma en el que fue escrito. Para ello vamos a usar el nodo “language identifify" que se encuentra dentro del grupo “IBM Watson” en la paleta de nodos. Arrastre el nodo desde la paleta y colóquelo entre los dos websockets que ya ha configurado.
 
-![Language Identity](images2/56. Language Identity.png)
-
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/56. Language Identity.png|alt=Language Identity]]
 
 Conecte el nodo “inputsocket” con el nodo “language identity”. Haga doble click sobre el segundo nodo para configurarlo. Vamos a cambiar el nombre del nodo a “idioma”.
 
-![Language Identity config](images2/57. Language Identity config.png)
-
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/57. Language Identity config.png|alt=Configuración nodo Language Identity]]
 
 Pulse el botón “Done” para terminar de configurar el nodo “idioma” y poder continuar.
 
