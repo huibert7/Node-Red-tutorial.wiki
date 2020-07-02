@@ -230,19 +230,19 @@ Haga click en la casilla para confirmar que no desea seguridad y luego pulse el 
 
 Ignore la siguiente pantalla y simplemente pulse el botón “Next” para continuar.
 
-![Browse available nodes](images2/41. Browse available nodes.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/41. Browse available nodes.png|alt=Browse available nodes]]
 
 Ya casi terminamos. En la siguiente pantalla simplemente pulse el botón “Finish” para terminar de configurar el ambiente y arrancar la instancia.
 
-![Botón Finish](images2/42. Finish.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/42. Finish.png|alt=Botón Finish]]
 
 Cuando aparezca la siguiente pantalla, habremos completado el proceso de configuración y estaremos listos para empezar.
 
-![Node-RED](images2/43. Node-RED.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/43. Node-RED.png|alt=Node-RED]]
 
 Pulse el siguiente botón para accesar al entorno de desarrollo gráfico:
 
-![Botón Finish](images2/44. Go to editor.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/44. Go to editor.png|alt=Ir al editor]]
 
 
 
@@ -256,7 +256,7 @@ La comunicación entre el navegador y el servidor se hará mediante el uso de we
 ### Construcción del flujo
 Si siguió las instrucciones previas, en este momento su pantalla debe mostrar algo muy similar a lo que se aprecia en la siguiente imagen:
 
-![Build flow](images2/45. Editor.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/45. Editor.png|alt=Diseñar el flujo]]
 
 Node-RED ha creado para nosotros un flujo muy sencillo con dos nodos, el cual no necesitamos. Por lo tanto, nuestro primer paso será borrarlo. Seleccione ambos nodos ("Hello Node-RED!" y "msg.payload") y bórrelos usando la tecla para borrar.
 
@@ -264,32 +264,32 @@ Vamos a construir un nuevo flujo deslizando nodos de la paleta situada del lado 
 
 Sabemos que nuestro flujo va a recibir el texto a traducir a través de un websocket. Por lo tanto vamos a empezar a diseñar nuestro flujo arrastrando un nodo de tipo "websocket in" de la sección “Network”.
 
-![Websocket](images2/46. Websocket.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/46. Websocket.png|alt=Websocket]]
 
 Tenga cuidado porque hay otro websocket llamado "websocket out" en la misma sección", que es diferente y que usaremos más adelante.
 
 Es necesario configurar el websocket, por lo que simplemente hacemos doble-click sobre el ícono para editar la configuración.
 
-![Websocket config](images2/47. Websocket config.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/47. Websocket config.png|alt=Configuración del Websocket]]
 
 El tipo de websocket definido por defecto (“Listen on”) es correcto, por lo que no es necesario cambiarlo.
 Lo que sí debemos definir es la ruta (path en inglés) en la que estará escuchando nuestro websocket. Para ello es necesario pulsar el botón con el ícono en forma de lápiz:
 
-![Edit icon](images2/48. Edit icon.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/48. Edit icon.png|alt=Ícono Editar]]
 
 Esto nos abre una nueva ventana en la que podemos definir la ruta en la que estará escuchando nuestro WebSocket. Por defecto vemos que la ruta usada es /ws/example. Sin embargo es muy fácil cambiarlo por la ruta que más le guste.
 
-Para este ejercicio decidí usar la ruta /ws/misocket, por lo que le sugiero que haga lo mismo para poder seguir las instrucciones. Esto significa que, en mi caso, para conectarme a este websocket deberé usar el siguiente URL, ws://mitraductor.mybluemix.net/ws/misocket.
+Para este ejercicio decidí usar la ruta /ws/misocket, por lo que le sugiero que haga lo mismo para poder seguir las instrucciones. Esto significa que, en mi caso, para conectarme a este websocket deberé usar el siguiente URL, wss://mitraductor.mybluemix.net/ws/misocket.
 
-![Websocket edit pane](images2/49. Websocket edit pane.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/49. Websocket edit pane.png|alt=Panel de edición del websocket]]
 
 Para continuar, pulse el botón “Add”.
 
-![Notón Add](images2/50. Add button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/50. Add button.png|alt=Botón Add]]
 
 Ahora ya solo falta ponerle un nombre a este nodo para facilitar la lectura del flujo. En mi caso decidí llamarlo “inputsocket”.
 
-![Websocket edit pane](images2/51. Websocket edit pane (2).png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/51. Websocket edit pane (2).png|alt=Panel de edición del websocket (2)]]
 
 Pulse el botón “Done” para continuar”.
 
