@@ -293,27 +293,24 @@ Ahora ya solo falta ponerle un nombre a este nodo para facilitar la lectura del 
 
 Pulse el botón “Done” para continuar”.
 
-![Botón Done](images2/52. Done button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 Como nuestro flujo tan solo tiene un nodo, aún no hace, así que continuemos agregando más nodos. Sabemos que la respuesta de nuestro flujo se entregará a través de un websocket. Por lo tanto, podemos arrastrar un websocket de tipo “output” a nuestro espacio de trabajo.
 
-![Output Websocket](images2/53. Output websocket.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/53. Output websocket.png|alt=Output Websocket]]
 
 Este websocket también se necesita configurar. Utilizando el mismo procedimiento que el que usamos para el websocket de entrada, modifique los campos tal y como se indica en la siguiente pantalla.
 
-![Output websocket edit pane](images2/54. Output Websocket edit pane.png)
-
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/54. Output Websocket edit pane.png|alt=Panel de edición del Output Websocket]]
 
 En este caso la configuración será más sencilla, porque vamos a reutilizar la misma ruta que la que usamos para el websocket de entrada. Esto es normal, dado que en realidad estamos hablando de un solo WebSocket, el cual se va a usar tanto para recibir mensajes como para mandar la contestación al browser. Elija un nombre para este nodo (yo decidí llamarlo “outputsocket”). Pulse el botón “Done” para continuar”.
 
-![Botón Done](images2/52. Done button.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 
 En este momento, en su espacio de trabajo deben aparecer dos nodos, tal y como se muestra a continuación.
 
-![Build flow](images2/55. Build flow (2).png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/55. Build flow (2).png|alt=Construcción del flujo (2)]]
 
 En nuestro flujo, lo primero que debemos hacer tras recibir el mensaje es identificar el idioma en el que fue escrito. Para ello vamos a usar el nodo “language identifify" que se encuentra dentro del grupo “IBM Watson” en la paleta de nodos. Arrastre el nodo desde la paleta y colóquelo entre los dos websockets que ya ha configurado.
 
@@ -329,13 +326,13 @@ Conecte el nodo “inputsocket” con el nodo “language identity”. Haga dobl
 
 Pulse el botón “Done” para terminar de configurar el nodo “idioma” y poder continuar.
 
-![Botón Done](images2/52. Done button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 
 
 Ahora ya tenemos los dos primeros nodos de nuestro flujo configurados y conectados.
 
-![Build flow](images2/58. Build flow (3).png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/58. Build flow (3).png|alt=Construcción del flujo (3)]]
 
 
 
@@ -351,8 +348,7 @@ Ya tenemos el identificador del idioma original del texto, el cual está almacen
 
 Agregue un nodo de tipo “function” a su flujo y conéctelo al nodo de idioma. Haga doble click sobre el mismo para editarlo.
 
-![Botón Done](images2/59. Function node.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 
 A este nodo le vamos a poner el nombre de “Prepara” porque solo se va a encargar de preparar los valores que espera recibir el siguiente nodo, que será el de traducción de texto. También vamos a completar la función JavaScript para que haga lo que necesitamos. En este caso solo necesitamos agregar la siguiente línea:
@@ -366,12 +362,11 @@ Cuando se ejecute la función JavaScript, msg.srclang tomará como valor el iden
 
 Pulse el botón “Done” para terminar de configurar el nodo “Prepara” y poder continuar.
 
-![Botón Done](images2/52. Done button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 Su flujo debería ahora estar tal y como se muestra a continuación.
 
-![Build flow](images2/61. Build flow (4).png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/61. Build flow (4).png|alt=Construcción del flujo (4)]]
 
 
 Ahora ya estamos en condiciones de utilizar el nodo de traducción, conocido en inglés como “language translator” y que se encuentra bajo el grupo de “IBM Watson”. Arrastre el nodo sobre su espacio de trabajo y colóquelo junto al nodo de “Prepara”. Ahora conecte ambos nodos.
@@ -386,23 +381,22 @@ Finalmente, asegúrese de que está marcada la opción “Not using translation 
 
 Pulse el botón “Done” cuando haya terminado de configurar el nodo.
 
-![Botón Done](images2/52. Done button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 Ya nos falta muy poco para terminar nuestro flujo. Solo falta conectar el nodo de “Traducción” con el de “outputsocket” que creamos al inicio. Una vez que lo haya hecho, su flujo debe quedar de la siguiente manera:
 
-![Build flow](images2/63. Build flow (5).png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/63. Build flow (5).png|alt=Construcción del flujo (5)]]
 
 
 Nuestro flujo está casi completo. Solo nos falta proveer la información que necesitan los dos nodos de websockets para funcionar, a saber el servidor en el que correrá el flujo y el puerto que usaremos para conectarnos. Como se trata de información que deben compartir los dos nodos, vamos a usar un nodo de configuración que provea esa información a todos los nodos del flujo que la requieran. Eso es más eficiente que agregar la misma información en cada uno de los nodos. Para ello vamos a añadir a nuestro flujo, un nodo de configuración, pero ese nodo no se encuentra actualmente en nuestra paleta, por lo que primero debemos agregarlo.
 
 Haga click en el menú ![Botón Deploy](images2/11. Hamburger menu.png)y seleccione la opción "Manage palette"
 
-![Botón Deploy](images2/65. Manage palette.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/65. Manage palette.png|alt=Manage Palette]]
 
 Busque el nodo "node-red-contrib-config".
 
-![Botón Deploy](images2/66. Add node.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/66. Add node.png|alt=Add Node]]
 
 
 
