@@ -354,7 +354,7 @@ msg.srclang = msg.lang.language
 ```
 Cuando se ejecute la función JavaScript, msg.srclang tomará como valor el identificador del idioma que detectó el nodo “idioma”.
 
-![Edit function node](images2/60. Edit function node.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/60. Edit function node.png|alt=Editar nodo function]]
 
 Pulse el botón “Done” para terminar de configurar el nodo “Prepara” y poder continuar.
 
@@ -373,7 +373,7 @@ Como este servicio va a traducir siempre el texto al inglés es importante que e
 
 Finalmente, asegúrese de que está marcada la opción “Not using translation utility” tal y como se muestra a continuación.
 
-![Edit language translator node](images2/62. Edit language translator node.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/62. Edit language translator node.png|alt=Editar nodo language translator]]
 
 Pulse el botón “Done” cuando haya terminado de configurar el nodo.
 
@@ -400,30 +400,27 @@ Pulse el botón "install" ![Botón Deploy](images2/67. Install.png)y luego "Clos
 
 Ahora ya podemos instalar el nuevo nodo. Busque el nodo "Config" en su paleta, dentro del grupo "function".
 
-![Botón Deploy](images2/69. Config.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/69. Config.png|alt=Nodo Config]]
 
 
 Este nodo no se necesita conectar a ningún otro nodo, porque afecta a todos los nodos del flujo. Por lo tanto, su flujo debe verse de la siguiente manera:
 
-![Botón Deploy](images2/70. Build flow (6).png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/70. Build flow (6).png|alt=Construcción del flujo (6)]]
 
 
 Nuestro último paso va a consistir en configurar nuestro nodo Config. Haga doble click sobre el nodo para abrir la pantalla de configuración.
 
-![Botón Deploy](images2/71. Configure Config.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/71. Configure Config.png|alt=Configuración del nodo Config]]
 
 Agregue las propiedades "host" y "port", tal y como se muestra en la imagen anterior, con sus valores correspondientes. Cuando termine, pulse el siguiente botón:
 
-![Botón Done](images2/52. Done button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/52. Done button.png|alt=Botón Done]]
 
 
 
 Por fin vamos a poder probar nuestro flujo, pero para poder hacerlo, primero es necesario ponerlo en producción en su servidor. Para ello simplemente pulse el botón “Deploy”.
 
-![Botón Deploy](images2/64. Deploy.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/64. Deploy.png|alt=Botón Deploy]]
 
 
 En principio, tras unos pocos segundos, en su browser debería aparecer el mensaje “Successfully Deployed” (Publicado exitosamente).
