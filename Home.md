@@ -113,40 +113,40 @@ Por defecto está seleccionado el plan gratuito que nos permite traducir hasta u
 
 Una vez creado el servicio, la página le muestra información acerca de cómo usar el servicio.
 
-![Language Translator created](images2/18. Language Translator Manual.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/18. Language Translator Manual.png|alt=Manual del servicio Language Translator]]
 
 
 
 ### Activación del servicio de Node-RED
 Tal y como ya mencionamos anteriormente, usaremos Node-RED para crear el flujo aflictivo en el servidor. Para poder crear el servicio de Node-RED, debemos regresar al catálogo de servicios de IBM Cloud (puede hacerlo pulsando la liga "Catalog"). Busque Node-RED en la barra de búsquedas y haga click sobre el botón Node-RED App, tal y como se muestra a continuación.
 
-![Service catalog starter kit](images2/22. Service Catalog (starter kit).png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/22. Service Catalog (starter kit).png|alt=Node-RED Starter kit]]
 
 Pulse el botón Node-RED Starter y esto nos llevará a la página que describe el servicio..
 
-![Node-Red Starter](images2/23. Node-Red description.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/23. Node-Red description.png|alt=Descripción Node-RED]]
 
 Pulse el botón "Get started" para crear una instancia del servicio (también se logra lo mismo haciendo click sobre la pestaña "Create").
 
-![Botón Create](images2/24. Get Started.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/24. Get Started.png|alt=Get Started]]
 
 En esta pantalla, si lo desea  puede cambiar el nombre asignado por defecto a la aplicación por uno que prefiera (por ejemplo MiTraductor).
 
-![Create a Cloud Foundry app](images2/25. Node-RED Create.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/25. Node-RED Create.png|alt=Node-RED Create]]
 
 Verifique que el pricing plan es Lite porque ese es el plan gratuito que vamos a usar.
 
 Pulse el siguiente botón para crear la instancia :
 
-![Botón Create](images2/17. Create.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/17. Create.png|alt=Botón Create]]
 
 IBM Cloud creará entonces un nuevo entorno para ejecutar sus aplicaciones. Este es un proceso que puede durar unos minutos porque incluye instalar Node-RED así como una base de datos No-SQL llamada Cloudant.
 
-![Botón Create](images2/26. Node-RED instalado.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/26. Node-RED instalado.png|alt=Node-RED instalado]]
 
 Una vez terminado el proceso de instalación, lo primero que tenemos que hacer es agregar el servicio de traducción que creamos previamente a nuestra aplicación. Pulse el siguiente botón:
 
-![Botón Create](images2/27. Connect existing services.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/27. Connect existing services.png|alt=Connect existing services]]
 
 
 
