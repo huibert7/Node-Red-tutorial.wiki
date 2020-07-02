@@ -92,7 +92,7 @@ El servicio de traducción de Watson, al igual que todos los demás que ofrece I
 
 Esto nos lleva a la siguiente pantalla en la que podemos activar algunod e los más de 190 servicios que actualmente ofrece IBM Cloud.
 
-[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/13. Cloud catalog.png|alt=Catálogo de servicios]]
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/13. Cloud Catalog.png|alt=Catálogo de servicios]]
 
 Seleccione la sección de Serviciosen la barra de la izquierda  y marque la opción de AI / Machine Learning (Inteligencia artificial para encontrar el servicio de traducción de Watson.
 
@@ -105,7 +105,7 @@ Ahora busque y pulse el botón de Language Translator.
 En la siguiente pantalla se muestra información adicional del servicio que usaremos. 
 
 ![Language translator Service](images2/16. Language Translator Service.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/16. Language Translator Service.png|alt=Language Translator Service]]
 
 
 Por defecto está seleccionado el plan gratuito que nos permite traducir hasta un máximo de un millón de caracteres al mes. Es el que usaremos. Simplemente pulse el siguiente botón:
