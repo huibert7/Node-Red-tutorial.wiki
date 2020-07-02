@@ -170,65 +170,61 @@ Para desplegar la aplicación pulse el botón "Deploy your app". Esto tendrá co
 
 En la siguiente pantalla deberá crear un IBM CLoud API Key para permitir que el proceso de CI pueda accesar los recursos creados de forma segura.
 
-![Botón Create](images2/31. Deploy config.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/31. Deploy config.png|alt=Deploy config]]
 
 Pulse el botón "New"
 
-![My App](images2/32. New.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/32. New.png|alt=Botón New]]
 
 
 
 En la siguiente pantalla simplemente pulse "OK sin modificar los valores por defecto porque para este ejercicio no necesitamos conservar esta llave en un repositorio seguro.
 
-![My App](images2/33. Create API Key.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/33. Create API Key.png|alt=Create API Key]]
 
 
 FInalmente, asegúrese de que su entorno dispone de al menos 128MB de memoria (256MB es el valor por defecto) ya que con menos el entorno de Node-RED podría no arrancar. También puede elegir el centro de datos en el que se ejecutará su aplicación, aunque para este ejercicio no es necesario cambiarlo. Pulse el botón "Next" para continuar.
 
-![My App](images2/5. Next.png)
-
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/5. Next.png|alt=Botón Next]]
 
 En la siguiente pantalla, solo debe asegurarse de que el centro de datos corresponda con el que seleccionó en la pantalla anterior.
 
-![My App](images2/34. Configure DevOps keychain.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/34. Configure DevOps keychain.png|alt=Configure DevOps keychain]]
 
 Para continuar, pulse el siguiente botón:
 
-![Botón Routes](images2/35. Create (small).png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/35. Create (small).png|alt=Botón Create]]
 
 
 
 Espere unos segundos a ser notificado que el proceso ha sido completado de forma satisfactoria. Después de un tiempo, la sección de "Deployment Automation" se refrescará automáticamente y mostrará los detalles del Delivery Pipeline que acaba de crear. El estatus pasará primero a "In progress" y posteriormente a "Success" cuando el pipeline termine de ejecutarse y haya arrancado la aplicación. Este proceso puede tardar varios minutos.
 
-![My App](images2/36. Delivery Pipeline status.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/36. Delivery Pipeline status.png|alt=Delivery Pipeline status]]
 
 
 
 Refresque la página para actualizar los detalles de su aplicación.  
 
-![Botón Routes](images2/37. Details.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/37. Details.png|alt=Detalles de la aplicación]]
 
 
 Antes de empezar a usar nuestro entorno de Node-RED, debemos configurarlo. Haga click sobre la liga que aparece junto a "App URL".
 
-![Welcome to Node-RED](images2/38. Welcome to Node-RED.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/38. Welcome to Node-RED.png|alt=Welcome to Node-RED]]
 
 Pulse el botón “Next” para continuar.
 
-![Botón Next](images2/39. Next button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/39. Next button.png|alt=Botón Next]]
 
 
 
 Como se trata de un ejercicio que pretendemos ejecutar en menos de 45 minutos, vamos a realizar la configuración más básica posible del entorno Node-RED, sin ponerle seguridad alguna. Es evidente, que en condiciones normales, esto no es algo recomendable.
 
-![Secure Node-RED](images2/40. Secure Node-RED.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/40. Secure Node-RED.png|alt=Seguridad Node-RED]]
 
 Haga click en la casilla para confirmar que no desea seguridad y luego pulse el botón “Next” para continuar.
 
-![Botón Next](images2/39. Next button.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/39. Next button.png|alt=Botón Next]]
 
 
 
