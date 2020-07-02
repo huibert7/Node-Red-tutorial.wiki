@@ -79,7 +79,8 @@ El sistema tardará unos segundos en crear su cuenta.
 
 Ya está listo para empezar a usar la plataforma PaaS de IBM. Esta es la página principal de IBM Cloud, el Dashboard donde se encuentra información relevante para su cuenta.
 
-![Botón Create Account](images2/9. Pantalla Principal.png) Siempre puede regresar a esta pantalla pulsando el ícono ![Icono Dashboard](images2/10. Dashboard icon.png)o seleccionando la opción "Dashboard" en el menú de navegación, al que se accede al pulsar el ícono ![Icono Dashboard](images2/11. Hamburger menu.png)en la esquina superior izquierda de la pantalla.
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/9. Pantalla Principal.png|alt=Pantalla Principal]]
+Siempre puede regresar a esta pantalla pulsando el ícono ![Icono Dashboard](images2/10. Dashboard icon.png)o seleccionando la opción "Dashboard" en el menú de navegación, al que se accede al pulsar el ícono ![Icono Dashboard](images2/11. Hamburger menu.png)en la esquina superior izquierda de la pantalla.
 
 ## Activación de los servicios que usará nuestra aplicación
 Nuestra aplicación será muy sencilla y solo usará dos servicios. Por un lado necesitaremos el servicio de traducción y por otro lado usaremos Node-RED para crear el web-socket que invocará el servicio de traducción cuando lo solicite el usuario.
