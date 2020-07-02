@@ -104,13 +104,12 @@ Ahora busque y pulse el botón de Language Translator.
 
 En la siguiente pantalla se muestra información adicional del servicio que usaremos. 
 
-![Language translator Service](images2/16. Language Translator Service.png)
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/16. Language Translator Service.png|alt=Language Translator Service]]
 
 
 Por defecto está seleccionado el plan gratuito que nos permite traducir hasta un máximo de un millón de caracteres al mes. Es el que usaremos. Simplemente pulse el siguiente botón:
 
-![Botón Create](images2/17. Create.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/17. Create.png|alt=Botón Create]]
 
 Una vez creado el servicio, la página le muestra información acerca de cómo usar el servicio.
 
