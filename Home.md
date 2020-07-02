@@ -142,7 +142,7 @@ Pulse el siguiente botón para crear la instancia :
 
 IBM Cloud creará entonces un nuevo entorno para ejecutar sus aplicaciones. Este es un proceso que puede durar unos minutos porque incluye instalar Node-RED así como una base de datos No-SQL llamada Cloudant.
 
-[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/26. Node-RED instalado.png|alt=Node-RED instalado]]
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/26. Node-RED Instalado.png|alt=Node-RED instalado]]
 
 Una vez terminado el proceso de instalación, lo primero que tenemos que hacer es agregar el servicio de traducción que creamos previamente a nuestra aplicación. Pulse el siguiente botón:
 
@@ -152,19 +152,19 @@ Una vez terminado el proceso de instalación, lo primero que tenemos que hacer e
 
 Podemos observar que el servicio de Cloudant ya está conectado a nuestra aplicación pero que el de traducción aún no está.
 
-![Botón Create](images2/28. Connect translation service.png)
-
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/28. Connect translation service.png|alt=Connect translation service]]
 
 
 Seleccione el servicio de traducción, tal y como se muestra en la anterior imagen y pulse el botón "Next". Espere unos segundos a que se actualice la pantalla y muestre los dos servicios conectados a su aplicación.
 
 ![Botón Create](images2/29. Services connected.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/29. Services connected.png|alt=Services connected]]
 
 Hasta ahora lo que hemos hecho es crear la aplicación Node-RED así como los servicios que requiere pero aún no la hemos desplegado en IBM Cloud, por lo que aún no la podemos ejecutar.
 
 Para desplegar la aplicación pulse el botón "Deploy your app". Esto tendrá como efecto la activación del proceso de Continuous Integration (CI).
 
-![Botón Create](images2/30. Deploy your app.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/30. Deploy your app.png|alt=Deploy your app]]
 
 
 
