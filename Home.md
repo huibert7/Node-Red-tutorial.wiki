@@ -41,40 +41,39 @@ Si ya tiene un ID de IBM, puede usarlo para solicitar su cuenta de evaluación y
 
 Para obtener su ID de IBM, haga click en la liga "Create an account"
 
-[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/3. Create Account.png|alt=Registro]]
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/3. Create Account.png|alt=Crear cuenta]]
 
 A continuación le aparecerá la siguiente forma, la cual deberá rellenar para poder obtener su ID de IBM y poder empezar a trabajar.
 
-![Registration](images2/4. Registration.png)
 [[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/4. Registration.png|alt=Registro]]
 
 Primero rellene los datos de su correo electrónico y elija una contraseña. Posteriormente pulse el siguiente botón:
 
-![Botón Next](images2/5. Next.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/5. Next.png|alt=Botón Next]]
 
 A continuación, IBM le mandará un correo electrónico a la dirección que proporcionó. En el correo vendrá un código de cinco dígitos que tendrá que poner en la forma y luego pulsar de nuevo el botón Next:
 
-![Botón Next](images2/5. Next.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/5. Next.png|alt=Botón Next]]
 
 Finalmente, rellene sus datos personales.
 
-![Información personal](images2/6. Personal Information.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/6. Personal Information.png|alt=Información personal]]
 
 Pulse de nuevo el botón Next:
 
-![Botón Next](images2/5. Next.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/5. Next.png|alt=Botón Next]]
 
 
 
 Para crear su cuenta en IBM Cloud solo le falta pulsar el botón "Create Account"
 
-![Botón Create Account](images2/7. Create Account.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/7. Create Account.png|alt=Crear cuenta]]
 
 
 
 Confirme que entiende el uso que hará IBM de sus datos personales y pulse el botón "Proceed".
 
-![Pantalla de Privacidad](images2/8. Privacidad.png)
+[[https://github.com/huibert7/Node-Red-tutorial/blob/master/Documentation/images2/8. Privacidad.png|alt=Pantalla de Privacidad]]
 
 El sistema tardará unos segundos en crear su cuenta.
 
